@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Happy Birthday!</title>
-  <meta name="description" content="A little birthday surprise just for you!">
-  <meta property="og:title" content="Happy Birthday!">
-  <meta property="og:description" content="Tap to open your birthday card!">
+  <title>Anaya's Birthday Photos</title>
+  <meta name="description" content="A birthday surprise for Anaya, with cake, candles, and confetti!">
+  <meta property="og:title" content="Anaya's Birthday Photos">
+  <meta property="og:description" content="A birthday surprise for Anaya!">
   <meta property="og:image" content="https://pro-arzzon.github.io/anaya-birthday/birthday.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://pro-arzzon.github.io/anaya-birthday/">
@@ -17,23 +17,36 @@
       margin: 0;
       background: #17121f;
       display: flex;
+      flex-direction: column;
       justify-content: center;
       align-items: center;
+      gap: 1rem;
+      padding: 1.5rem 1rem;
+      box-sizing: border-box;
       min-height: 100vh;
       min-height: 100dvh;
     }
 
+    h1 {
+      margin: 0;
+      color: #ffe4ec;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.75rem, 6vw, 3.5rem);
+      text-align: center;
+    }
+
     img {
       display: block;
-      max-width: 100%;
-      max-height: 100vh;
-      max-height: 100dvh;
+      width: min(100%, 900px);
+      max-height: calc(100vh - 9rem);
+      max-height: calc(100dvh - 9rem);
       object-fit: contain;
       border-radius: 12px;
     }
   </style>
 </head>
 <body>
+  <h1>Anaya's Birthday Photos</h1>
   <img src="birthday.png" alt="A colorful birthday cake with candles, balloons, and confetti">
 </body>
 </html>
